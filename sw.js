@@ -1,5 +1,5 @@
 // Servicio Worker (SW)
-//V3
+//V4
 let idleTimer;
 
 function setIdle() {
